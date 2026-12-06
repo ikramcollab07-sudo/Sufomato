@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#260d19">
+  <title>SFUMATO — Open Day</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="noise"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="masthead">
+    <div class="brand">S<span>✳</span>FUMATO</div>
+    <div class="brand-sub">ART CLUB · BORDJ BOU ARRÉRIDJ</div>
+    <div class="edition">AN ARTISTIC GATHERING / 2026</div>
+  </header>
+
+  <main>
+
+    <!-- OPENING SCENE -->
+
+    <section class="hero" id="hero">
+
+      <div class="hero-side side-left">ART · IDEAS · EXPRESSION</div>
+      <div class="hero-side side-right">A NEW CHAPTER BEGINS</div>
+
+      <div class="hero-content">
+        <p class="pre-title">YOU ARE CORDIALLY INVITED TO</p>
+
+        <div class="hero-title">
+          <span class="hero-small">THE</span>
+          <h1>OPEN <em>DAY</em></h1>
+          <span class="hero-line"></span>
+          <p class="hero-club">SFUMATO ART CLUB</p>
+        </div>
+
+        <p class="hero-description">
+          A meeting of creativity, imagination<br>
+          and inspiring people.
+        </p>
+
+        <div class="envelope-scene" id="envelopeScene">
+
+          <div class="envelope-glow"></div>
+
+          <div class="envelope" id="envelope">
+
+            <div class="letter">
+              <span class="letter-mark">S</span>
+              <span class="letter-text">YOU'RE INVITED</span>
+            </div>
+
+            <div class="env-back"></div>
+            <div class="env-pocket"></div>
+            <div class="env-flap"></div>
+
+            <button class="wax" id="openButton" aria-label="Open the invitation">
+              <span>S</span>
+              <i>✳</i>
+            </button>
+
+          </div>
+        </div>
+
+        <button class="discover" id="discoverButton">
+          <span>UNSEAL YOUR INVITATION</span>
+          <b>↓</b>
+        </button>
+
+        <p class="hero-footnote">A LITTLE ART. A LOT OF INSPIRATION.</p>
+      </div>
+
+      <div class="hero-bottom">
+        <span>SCROLL INTO OUR WORLD</span>
+        <span>✳</span>
+        <span>EST. 2026</span>
+      </div>
+
+    </section>
+
+
+    <!-- INVITATION EXPERIENCE -->
+
+    <section class="reveal" id="reveal" aria-hidden="true">
+
+      <div class="reveal-curtain curtain-left"></div>
+      <div class="reveal-curtain curtain-right"></div>
+
+      <div class="invitation-card">
+
+        <div class="card-inner">
+
+          <div class="card-topline">
+            <span>SFUMATO ART CLUB</span>
+            <span>OPEN DAY · 2026</span>
+          </div>
+
+          <div class="card-symbol">✳</div>
+
+          <p class="card-kicker">A DAY TO DISCOVER · A SPACE TO CONNECT</p>
+
+          <h2 class="main-heading">
+            OPEN<br>
+            <em>DAY</em>
+          </h2>
+
+          <div class="heading-rule">
+            <span></span> ✳ <span></span>
+          </div>
+
+          <p class="invitation-copy">
+            We open our doors to creativity, new encounters
+            and inspiring conversations.
+            Join us for a special day celebrating art,
+            ideas and the people who bring them to life.
+          </p>
+
+          <!-- ORIGINAL DRAWN ARTWORK -->
+
+          <div class="art-frame">
+            <svg viewBox="0 0 600 290" role="img" aria-label="Original Sfumato art illustration">
+
+              <defs>
+                <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f6eada"/>
+                  <stop offset="1" stop-color="#d9c2a7"/>
+                </linearGradient>
+
+                <linearGradient id="wineCloth" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#8a3c4d"/>
+                  <stop offset=".55" stop-color="#501b30"/>
+                  <stop offset="1" stop-color="#2e1120"/>
+                </linearGradient>
+
+                <linearGradient id="brushGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f2d7a0"/>
+                  <stop offset=".5" stop-color="#a77b42"/>
+                  <stop offset="1" stop-color="#e8c98a"/>
+                </linearGradient>
+              </defs>
+
+              <rect width="600" height="290" fill="url(#canvas)"/>
+
+              <path d="M0 190 Q100 135 190 180 T370 150 T600 170 L600 290 L0 290Z"
+                fill="url(#wineCloth)"/>
+
+              <path d="M0 220 Q120 155 210 208 T420 175 T600 192"
+                fill="none" stroke="#c17c7b" stroke-width="3" opacity=".5"/>
+
+              <path d="M20 248 Q120 205 220 240 T430 218"
+                fill="none" stroke="#e1b4a0" stroke-width="1.5" opacity=".3"/>
+
+              <!-- PALETTE -->
+
+              <path d="M85 200 C52 170 73 125 117 118 C162 108 205 138 205 175 C205 211 168 233 127 229 C108 227 95 216 85 200Z"
+                fill="#f1dfc7" stroke="#9c7656" stroke-width="2"/>
+
+              <circle cx="110" cy="160" r="13" fill="#8a3046"/>
+              <circle cx="150" cy="143" r="12" fill="#c47d69"/>
+              <circle cx="176" cy="183" r="13" fill="#b38b4e"/>
+              <circle cx="120" cy="202" r="11" fill="#59404c"/>
+
+              <!-- BRUSH -->
+
+              <g transform="rotate(-28 340 130)">
+                <rect x="333" y="50" width="10" height="190" rx="5" fill="url(#brushGold)"/>
+                <rect x="330" y="45" width="16" height="22" rx="4" fill="#93603d"/>
+                <path d="M333 46 Q336 15 338 4 Q351 25 346 46Z" fill="#38212a"/>
+              </g>
+
+              <!-- FLOWER -->
+
+              <path d="M465 240 Q440 190 473 145 Q487 120 480 90"
+                fill="none" stroke="#536044" stroke-width="3"/>
+
+              <path d="M462 205 Q425 170 408 187 Q423 212 462 205Z"
+                fill="#657452"/>
+
+              <path d="M475 167 Q505 138 527 151 Q514 177 475 167Z"
+                fill="#79805b"/>
+
+              <g transform="translate(480 90)">
+                <ellipse rx="13" ry="34" fill="#70253a" transform="rotate(0) translate(0 -20)"/>
+                <ellipse rx="13" ry="34" fill="#983c50" transform="rotate(60) translate(0 -20)"/>
+                <ellipse rx="13" ry="34" fill="#76283d" transform="rotate(120) translate(0 -20)"/>
+                <circle r="11" fill="#35202a"/>
+                <circle r="4" fill="#d3a96e"/>
+              </g>
+
+              <!-- SMALL GOLDEN DETAILS -->
+
+              <path d="M30 55 Q65 30 93 48" fill="none" stroke="#a98759" stroke-width="1"/>
+              <path d="M30 63 Q65 38 93 56" fill="none" stroke="#a98759" stroke-width=".7"/>
+
+              <circle cx="285" cy="55" r="2" fill="#a98759"/>
+              <circle cx="300" cy="68" r="1.5" fill="#a98759"/>
+              <circle cx="315" cy="49" r="1" fill="#a98759"/>
+
+              <path d="M535 45 L543 60 L559 68 L543 76 L535 92 L527 76 L511 68 L527 60Z"
+                fill="none" stroke="#b18b5a" stroke-width="1"/>
+
+            </svg>
+          </div>
+
+          <p class="art-note">ART IS NOT WHAT YOU SEE, BUT WHAT YOU MAKE OTHERS SEE.</p>
+
+          <!-- WHO IS INVITED -->
+
+          <div class="audience">
+
+            <p class="audience-title">OUR DOORS ARE OPEN TO</p>
+
+            <div class="audience-list">
+              <span>CONTENT CREATORS</span>
+              <i>✳</i>
+              <span>UNIVERSITY CLUBS</span>
+              <i>✳</i>
+              <span>PROFESSORS</span>
+              <i>✳</i>
+              <span>STUDENTS & PUPILS</span>
+              <i>✳</i>
+              <span>EDUCATIONAL STAFF</span>
+            </div>
+
+            <p class="audience-ar" dir="rtl">
+              دعوة مفتوحة لجميع صنّاع المحتوى، وأعضاء الأندية الجامعية،
+              والأساتذة، والتلاميذ والطلبة، وكافة أفراد الطاقم التربوي.
+            </p>
+
+            <p class="audience-welcome">
+              You are all warmly welcome.
+            </p>
+
+          </div>
+
+
+          <!-- EVENT INFORMATION -->
+
+          <div class="event-info">
+
+            <div>
+              <span>DATE</span>
+              <strong>08 DECEMBER 2026</strong>
+            </div>
+
+            <div>
+              <span>TIME</span>
+              <strong>09:30 AM</strong>
+            </div>
+
+            <div>
+              <span>VENUE</span>
+              <strong>LECTURE HALL</strong>
+            </div>
+
+          </div>
+
+          <p class="closing-line">Let's make something beautiful together.</p>
+
+          <div class="signature">Sfumato Art Club</div>
+
+          <footer class="card-footer">
+            <span>BORDJ BOU ARRÉRIDJ · ALGERIA</span>
+            <a href="https://www.instagram.com/sfumato_art_club/" target="_blank" rel="noopener">
+              @SFUMATO_ART_CLUB
+            </a>
+          </footer>
+
+        </div>
+      </div>
+
+      <button class="close-button" id="closeButton">
+        CLOSE THE INVITATION ×
+      </button>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
